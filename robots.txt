@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stubanlukacs07-cyber.github.io/IldikoGymJourney/sitemap.xml
